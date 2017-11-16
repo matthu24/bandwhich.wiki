@@ -12,12 +12,12 @@ Users-
 *POST /api/users - sign up
 *GET /api/users/:id - returns user/artist
 
-###Albums-
+### Albums-
 *GET /api/albums/:id - returns album
 *POST /api/chirps - creates a chirp
 *PATCH /api/chirps/:id - edit a chirp
 *DELETE /api/chirps/:id - remove a chirp
 
-###Tracks-
+### Tracks-
 *POST /api/tracks - creates a chirp
 *DELETE /api/tracks/:id - remove a chirp
