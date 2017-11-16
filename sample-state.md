@@ -25,7 +25,6 @@
       11: {
         id: 11,
         username: "blue_macaw"
-       
       }
       23: {
         id: 23,
