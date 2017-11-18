@@ -12,7 +12,6 @@ Tracks: Album_id, User_id, title,
         id: 1,
         title: "bluebirds like blueberries",
         artist_id: 11
-        // current_user_likes allows us to know whether to post or delete a user's like!
         description: "the sound of blue"
       },
       2: {
@@ -33,7 +32,6 @@ Tracks: Album_id, User_id, title,
         id: 1,
         title: "bluebirds like blueberries",
         artist_id: 11
-        // current_user_likes allows us to know whether to post or delete a user's like!
         description: "the sound of blue"
       },
       2: {
