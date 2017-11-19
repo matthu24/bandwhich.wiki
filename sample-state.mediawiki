@@ -1,17 +1,19 @@
 
-{
+  {
   entities: {
     tracks: {
       1: {
         id: 1,
         title: "bluebirds like blueberries",
-        album_id: 11
+        album_id: 11,
+        artist_id: 1,
         description: "the sound of blue"
       },
       2: {
         id: 2,
         title: "bluebirds also like blue potatoes",
         artist_id: 25,
+        artist_id: 1
         description: "the sound of blue"
       },
     },
@@ -56,4 +58,4 @@
     id: 57,
     username: "blue_hawk"
   }
-}
+ }
