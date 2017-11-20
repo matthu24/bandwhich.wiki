@@ -1,25 +1,42 @@
- create_table "albums", force: :cascade do |t|
-    t.integer "user_id", null: false
-    t.string "title", null: false
-    t.integer "year", null: false
-    t.string "image_file_name"
-    t.index ["title"], name: "index_albums_on_title"
-  end
+# Database Schema
 
-  create_table "tracks", force: :cascade do |t|
-    t.integer "user_id"
-    t.integer "album_id"
-    t.string "title"
-    t.integer "track_num"
-    t.string "audio_file_name"
-    t.string "audio_content_type"
-  end
+## `users`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed         |       
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `image_file_name` | string    | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+  
+## `albums`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `title`              | string    | not null                       |
+| `year`               | integer   | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
 
-  create_table "users", force: :cascade do |t|
-    t.string "password_digest", null: false
-    t.string "session_token", null: false
-    t.string "username", null: false
-    t.string "image_file_name"
++ `user_id` references `users`  
+  
+## `tracks`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `album_id`        | integer   | not null, indexed, foreign key |  
+| `title`           | string    | not null                       |
+| `track_num`       | string    | not null                       |
+| `audio_file_name` | string    | not null                       |           
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `album_id` references `albums`
++ index on `[:album_id, :user_id], unique: true` 
 
 
-  end
