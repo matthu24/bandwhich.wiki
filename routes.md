@@ -1,3 +1,6 @@
+## HTML
+* `GET /` `StaticPagesController#root`
+
 ## Front end routes
 * `/sign in`
 * `/sign up`
