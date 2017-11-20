@@ -8,16 +8,21 @@
 
 ## API endpoints 
 
-### Users-
+### Users
 * POST /api/users - sign up
 * GET /api/users/:id - returns user/artist
 
-### Albums-
+### Sessions
+
+
+### Albums
 * GET /api/albums/:id - returns album
+* GET /api/users/:id/albums -returns albums for a particular user
 * POST /api/albums- creates a album
 * PATCH /api/albums/:id - edit a album
 * DELETE /api/albums/:id - remove a album
 
-### Tracks-
+### Tracks
+* GET /api/albums/:id/songs- returns songs from a particular album
 * POST /api/tracks - creates a track
 * DELETE /api/tracks/:id - remove a track
