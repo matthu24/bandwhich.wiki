@@ -1,59 +1,59 @@
 
- {
-  entities: {
-    tracks: {
+  {
+   entities: {
+     tracks: {
+       1: {
+         id: 1,
+         title: "bluebirds like blueberries",
+         album_id: 11,
+         artist_id: 1,
+         description: "the sound of blue"
+       },
+       2: {
+         id: 2,
+         title: "bluebirds also like blue potatoes",
+         artist_id: 25,
+         artist_id: 1
+         description: "the sound of blue"
+       },
+     },
+     albums: {
       1: {
-        id: 1,
-        title: "bluebirds like blueberries",
-        album_id: 11,
-        artist_id: 1,
-        description: "the sound of blue"
-      },
-      2: {
-        id: 2,
-        title: "bluebirds also like blue potatoes",
-        artist_id: 25,
-        artist_id: 1
-        description: "the sound of blue"
-      },
-    },
-    albums: {
-      1: {
-        id: 1,
-        title: "bluebirds like blueberries",
-        artist_id: 11
-        description: "the sound of blue"
-        track_ids: [1, 2]
-      },
-      2: {
-        id: 2,
-        title: "bluebirds also like blue potatoes",
-        artist_id: 25,
-        description: "the sound of blue"
-        track_ids: [3,4]
-      },
-    },
-    artists: {
-      11: {
-        id: 11,
-        username: "blue_macaw"
-        album_ids: [1]
-      }
-      23: {
-        id: 23,
-        username: "blue_parakeet"
-        album_ids: [2,3]
-      }
-    }
-  },
-  ui: {
-    loading: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"]
-  },
-  session: {
-    id: 57,
-    username: "blue_hawk"
-  }
-}
+         id: 1,
+         title: "bluebirds like blueberries",
+         artist_id: 11
+         description: "the sound of blue"
+         track_ids: [1, 2]
+       },
+       2: {
+         id: 2,
+         title: "bluebirds also like blue potatoes",
+         artist_id: 25,
+         description: "the sound of blue"
+         track_ids: [3,4]
+       },
+     },
+     artists: {
+       11: {
+         id: 11,
+         username: "blue_macaw"
+         album_ids: [1]
+       }
+       23: {
+         id: 23,
+         username: "blue_parakeet"
+         album_ids: [2,3]
+       }
+     }
+   },
+   ui: {
+     loading: true/false
+   },
+   errors: {
+     login: ["Incorrect username/password combination"]
+   },
+   session: {
+     id: 57,
+     username: "blue_hawk"
+   }
+ }
