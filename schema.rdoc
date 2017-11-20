@@ -1,4 +1,4 @@
-create_table "albums", force: :cascade do |t|
+ create_table "albums", force: :cascade do |t|
     t.integer "user_id", null: false
     t.string "title", null: false
     t.integer "year", null: false
