@@ -1,12 +1,13 @@
-### general
-App-
-* Nav bar 
-* main page
-* footer
+## Functional Component Hierarchy
++ `Root`
+  + `App`
+    + `NavBar`
+    + `MainPage`
+    + `Footer`
 
 ### Session Form
-* SessionFormContainer-
-* SessionForm
++ SessionFormContainer-
++ SessionForm
 
 ### Discover/Artists Page
 * UserIndexContainer 
