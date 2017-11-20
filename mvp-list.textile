@@ -1,0 +1,10 @@
+Bandcamp
+
+
+Upload to Heroku
+ReadMe
+Authentication
+Artist page
+Song player
+Search
+Upload/download songs
