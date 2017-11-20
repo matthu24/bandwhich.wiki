@@ -1,6 +1,5 @@
 Bandcamp
 
-
 # Upload to Heroku
 # ReadMe
 # Authentication
@@ -17,4 +16,4 @@ Bandcamp
 * Search will be an input field that will release a drop down menu of artists
 * Clicking on the menu will redirect to artist show page 
 # Download
-*Users can download tracks
+* Users can download tracks
