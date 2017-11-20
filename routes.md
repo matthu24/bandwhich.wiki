@@ -13,7 +13,8 @@
 * GET /api/users/:id - returns user/artist
 
 ### Sessions
-
+* POST /api/session - log in 
+* DELETE /api/session - log out
 
 ### Albums
 * GET /api/albums/:id - returns album
