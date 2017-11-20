@@ -1,4 +1,3 @@
-Bandcamp
 
 # Upload to Heroku
 # ReadMe
