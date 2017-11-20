@@ -37,14 +37,12 @@
       11: {
         id: 11,
         username: "blue_macaw"
+        album_ids: [1]
       }
       23: {
         id: 23,
         username: "blue_parakeet"
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan" 
+        album_ids: [2,3]
       }
     }
   },
