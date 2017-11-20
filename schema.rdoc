@@ -20,6 +20,6 @@
     t.string "session_token", null: false
     t.string "username", null: false
     t.string "image_file_name"
-    t.integer "image_file_size"
+
 
   end
