@@ -1,10 +1,10 @@
 ## Front end routes
-* /sign in
-* /sign up
-* /discover- list of artists
-* /users/:userId- artist page, shows albums 
-* /tracks/new- create a track form
-* /albums/:albumId- album page, shows tracks
+* `/sign in`
+* `/sign up`
+* `/discover- list of artists`
+* `/users/:userId- artist page, shows albums` 
+* `/tracks/new- create a track form`
+* `/albums/:albumId- album page, shows tracks`
 
 ## API endpoints 
 
