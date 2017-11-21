@@ -6,21 +6,21 @@
     + `Footer`
 
 ### Session Form
-+ SessionFormContainer
-+ SessionForm
++ `SessionFormContainer`
++ `SessionForm`
 
 ### Discover/Artists Page
-* UserIndexContainer 
-* UserIndex 
-* UserIndexItem
+* `UserIndexContainer`
+* `UserIndex` 
+* `UserIndexItem`
 
 ### Artist Show Page
-* ArtistShowContainer
-* ArtistShow
+* `ArtistShowContainer`
+* `ArtistShow`
 
 ### Album Show Page
-* AlbumShowContainer
-* AlbumShow
+* `AlbumShowContainer`
+* `AlbumShow`
 
 ### User Search
 
