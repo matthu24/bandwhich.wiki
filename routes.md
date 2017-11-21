@@ -27,6 +27,6 @@
 * `DELETE /api/albums/:id` - remove a album
 
 ### Tracks
-* `GET /api/albums/:id/songs`- returns songs from a particular album
+* `GET /api/albums/:id/tracks`- returns songs from a particular album
 * `POST /api/tracks` - creates a track
 * `DELETE /api/tracks/:id` - remove a track
