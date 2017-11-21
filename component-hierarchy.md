@@ -6,7 +6,7 @@
     + `Footer`
 
 ### Session Form
-+ SessionFormContainer-
++ SessionFormContainer
 + SessionForm
 
 ### Discover/Artists Page
